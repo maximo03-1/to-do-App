@@ -5,61 +5,69 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>To do APP</title>
         <link rel="stylesheet" href="style.css">
+        <link 
+            rel="stylesheet" 
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        >
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+        <link 
+            href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Patrick+Hand&display=swap" 
+            rel="stylesheet"
+        >
     </head>
     <body>
-        <nav class="sidebar">
-            <div class="sidebar-header">
-                <span class="logo">MT</span>
-                <span class="app-name">My Task</span>
+        <div class="app-container">
+            <div class="sidebar-wrapper">
+                <nav class="icon-rail">
+                    <span class="logo"><i class="fa-solid fa-bars"></i></span>
+                    <ul class="nav-list">
+                        <li><a href="#"><i class="fa-solid fa-house"></i></a></li>
+                        <li><a href="#"><i class="fa-solid fa-align-left"></i></i></a></li>
+                        <li><a href="#"><i class="fa-regular fa-circle-check"></i></a></li>
+                        <li><a href="#"><i class="fa-regular fa-star"></i></a></li>
+                    </ul>
+                    <div class="rail-footer">
+                        <a href="#"><i class="fa-solid fa-gear"></i></a>
+                    </div>
+                </nav>
+
+                <nav class="sidebar-panel">
+                    <div class="sidebar-header">
+                        <span class="app-name"><h3>My task</h3></span>
+                    </div>
+                    <ul class="nav-list">
+                        <li><a href="#"><i class="fa-solid fa-house"></i> <span>All tasks</span></a></li>
+                        <li><a href="#"><i class="fa-solid fa-align-left"></i> <span>Options</span></a></li>
+                        <li><a href="#"><i class="fa-regular fa-circle-check"></i> <span>Important</span></a></li>
+                        <li><a href="#"><i class="fa-regular fa-star"></i> <span>Finished</span></a></li>
+                    </ul>
+                    <div class="sidebar-footer">
+                        <a href="#"><i class="fa-solid fa-gear"></i> <span>Settings</span></a>
+                    </div>
+                </nav>
             </div>
+            <main class="card">
+                <header class="card-header">
+                    <h1>My Task</h1>
+                    <form class="task-form">
+                        <input 
+                            type="text" 
+                            placeholder="New task"
+                        >
+                        <button type="submit">+</button>
+                    </form>
+                </header>
+                <section class="task-list">
 
-            <ul class="nav-list">
-                <li>
-                    <a href="#">
-                        <span>⌂</span>
-                        <span>All tasks</span>
-                    </a>
-                </li>
-
-                <li>
-                    <a href="#">
-                        <span>✓</span>
-                        <span>Completed</span>
-                    </a>
-                </li>
-
-                <li>
-                    <a href="#">
-                        <span>★</span>
-                        <span>Important</span>
-                    </a>
-                </li>
-            </ul>
-
-            <div class="sidebar-footer">
-                <a href="#">
-                    <span>⚙</span>
-                    <span>Settings</span>
-                </a>
-            </div>
-    </nav>
-        <main class="card">
-            <header class="card-header">
-                <h1>My Task</h1>
-                <form class="task-form">
-                    <input 
-                        type="text" 
-                        placeholder="New task"
-                    >
-                    <button type="submit">+</button>
-                </form>
-            </header>
-            <section class="task-list">
-
-            </section>
-            <footer class="counter-task">
-                <span>0 pending tasks</span>
-            </footer>
-        </main>
+                </section>
+                <footer class="counter-task">
+                    <span>0 pending tasks</span>
+                </footer>
+            </main>
+        </div>
+        <script src="app.js"></script>
     </body>
 </html>
