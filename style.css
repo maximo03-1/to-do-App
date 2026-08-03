@@ -239,3 +239,89 @@ button {
     background-color: var(--colorSecu);
     color: white;
 }
+
+.task-list {
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+    gap: 1rem;
+}
+
+.task-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    border-radius: 12px;
+    background-color: var(--color-fondo);
+    color: var(--colorText);
+    box-shadow: 2px 2px 4px var(--sombra);
+}
+
+.task-left {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.task-card button {
+    display: flex;
+    background-color: var(--color-hoja);
+    border: 1px solid var(--colorSecu);
+    height: 25px;
+    width: 25px;
+    align-items: center;
+    box-shadow: none;
+}
+
+.btn-delete i{
+    color: var(--colorSecu);
+    font-size: 15px;
+}
+
+.btn-check{
+    transition: background-color .25s ease, transform .2s ease;
+}
+
+.btn-check.completed {
+    background-color: var(--colorSecu);
+    transform: scale(1.15);
+}
+
+.task-text{
+    position: relative;
+    display: inline-block;
+}
+
+.task-text::after{
+    content: "";
+    position: absolute;
+    border-radius: 2px;
+    left: 0;
+    top: 60%;
+    width: 0;
+    height: 2px;
+    background-color: rgb(19, 36, 19);
+    transform: translateY(-50%);
+    transition: width 0.25s ease;
+}
+
+.task-text.completed::after{
+    width: 105%;
+}
+
+.task-card{
+    opacity: 1;
+    transform: translateY(0);
+    transition: transform .25s ease, opacity .25s ease;
+}
+
+.task-card.entering{
+    opacity: 0;
+    transform: translateY(-15px);
+}
+
+.task-card.deleting{
+    transform: translateX(120px);
+    opacity: 0;
+}
